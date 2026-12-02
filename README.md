@@ -46,19 +46,19 @@ section below and the indexes, then commits and pushes.
 <!-- CPSAVER:STATS:START -->
 ## Progress
 
-**7** problems solved  (last updated 2026-11-25)
+**8** problems solved  (last updated 2026-12-02)
 
 Browse: [by platform](Index/BY_PLATFORM.md) | [by topic](Index/BY_TOPIC.md) | [by difficulty](Index/BY_DIFFICULTY.md)
 
 | Platform | Solved |
 |---|---|
+| HackerRank | 3 |
 | SPOJ | 3 |
 | Codeforces | 2 |
-| HackerRank | 2 |
 
-**Top topics:** implementation (2) · queue (2) · stack (2) · stl (2) · brute force (1) · constructive algorithms (1)
+**Top topics:** stack (3) · stl (3) · implementation (2) · queue (2) · brute force (1) · constructive algorithms (1)
 
-**By level:** Easy 5 · Medium 2
+**By level:** Easy 5 · Medium 3
 
 ### Starred
 
@@ -71,6 +71,7 @@ Browse: [by platform](Index/BY_PLATFORM.md) | [by topic](Index/BY_TOPIC.md) | [b
 
 | # | Problem | Platform | Difficulty | Level | Topics | Solution | Solved |
 |---|---|---|---|---|---|---|---|
+| 8 | [Simple Text Editor](https://www.hackerrank.com/contests/master/challenges/simple-text-editor/problem) | HackerRank | Medium | Medium | stl, stack | [Simple_Text_Editor.cpp](HackerRank/Simple_Text_Editor.cpp) | 2026-12-02 16:13 |
 | 7 | [Easy Stack](https://www.spoj.com/problems/STACKEZ/en/) | SPOJ | Easy | Easy | stack | [STACKEZ_Easy_Stack.cpp](SPOJ/STACKEZ_Easy_Stack.cpp) | 2026-11-25 |
 | 6 | [Easy Queue](https://www.spoj.com/problems/QUEUEEZ/en/) | SPOJ | Easy | Easy | queue | [QUEUEEZ_Easy_Queue.cpp](SPOJ/QUEUEEZ_Easy_Queue.cpp) | 2026-11-25 |
 | 5 | ★ [Ada and Queue](https://www.spoj.com/problems/ADAQUEUE/en/) | SPOJ | Medium | Medium | queue | [ADAQUEUE_Ada_and_Queue.cpp](SPOJ/ADAQUEUE_Ada_and_Queue.cpp) | 2026-11-25 |

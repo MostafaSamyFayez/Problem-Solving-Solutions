@@ -5,7 +5,7 @@
 Level: Easy / Medium / Hard from LeetCode, your header, or the rating (under 1200 Easy, under 1800 Medium, else Hard). Within a level: by rating.
 
 - [Easy](#easy) (5)
-- [Medium](#medium) (2)
+- [Medium](#medium) (3)
 
 ## Easy
 
@@ -22,4 +22,5 @@ Level: Easy / Medium / Hard from LeetCode, your header, or the rating (under 120
 | # | Problem | Platform | Difficulty | Level | Topics | Solution | Solved |
 |---|---|---|---|---|---|---|---|
 | 4 | ★ [Balanced Brackets](https://www.hackerrank.com/contests/master/challenges/balanced-brackets/problem) | HackerRank | Medium | Medium | stack | [Balanced_Brackets.cpp](../HackerRank/Balanced_Brackets.cpp) | 2026-11-25 |
+| 8 | [Simple Text Editor](https://www.hackerrank.com/contests/master/challenges/simple-text-editor/problem) | HackerRank | Medium | Medium | stl, stack | [Simple_Text_Editor.cpp](../HackerRank/Simple_Text_Editor.cpp) | 2026-12-02 16:13 |
 | 5 | ★ [Ada and Queue](https://www.spoj.com/problems/ADAQUEUE/en/) | SPOJ | Medium | Medium | queue | [ADAQUEUE_Ada_and_Queue.cpp](../SPOJ/ADAQUEUE_Ada_and_Queue.cpp) | 2026-11-25 |

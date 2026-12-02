@@ -6,8 +6,8 @@
 - [constructive algorithms](#constructive-algorithms) (1)
 - [implementation](#implementation) (2)
 - [queue](#queue) (2)
-- [stack](#stack) (2)
-- [stl](#stl) (2)
+- [stack](#stack) (3)
+- [stl](#stl) (3)
 
 ## brute force
 
@@ -41,6 +41,7 @@
 |---|---|---|---|---|---|---|---|
 | 7 | [Easy Stack](https://www.spoj.com/problems/STACKEZ/en/) | SPOJ | Easy | Easy | stack | [STACKEZ_Easy_Stack.cpp](../SPOJ/STACKEZ_Easy_Stack.cpp) | 2026-11-25 |
 | 4 | ★ [Balanced Brackets](https://www.hackerrank.com/contests/master/challenges/balanced-brackets/problem) | HackerRank | Medium | Medium | stack | [Balanced_Brackets.cpp](../HackerRank/Balanced_Brackets.cpp) | 2026-11-25 |
+| 8 | [Simple Text Editor](https://www.hackerrank.com/contests/master/challenges/simple-text-editor/problem) | HackerRank | Medium | Medium | stl, stack | [Simple_Text_Editor.cpp](../HackerRank/Simple_Text_Editor.cpp) | 2026-12-02 16:13 |
 
 ## stl
 
@@ -48,3 +49,4 @@
 |---|---|---|---|---|---|---|---|
 | 1 | [Left Rotation](https://www.hackerrank.com/contests/rait-a-thon/challenges/array-left-rotation/problem) | HackerRank | Easy | Easy | stl | [Left_Rotation.cpp](../HackerRank/Left_Rotation.cpp) | 2026-11-23 |
 | 3 | [Jzzhu and Children](https://codeforces.com/problemset/problem/450/A) | Codeforces | 1000 | Easy | stl, implementation | [450A_Jzzhu_and_Children.cpp](../Codeforces/450A_Jzzhu_and_Children.cpp) | 2026-11-25 |
+| 8 | [Simple Text Editor](https://www.hackerrank.com/contests/master/challenges/simple-text-editor/problem) | HackerRank | Medium | Medium | stl, stack | [Simple_Text_Editor.cpp](../HackerRank/Simple_Text_Editor.cpp) | 2026-12-02 16:13 |
