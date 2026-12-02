@@ -4,7 +4,7 @@
 
 Level: Easy / Medium / Hard from LeetCode, your header, or the rating (under 1200 Easy, under 1800 Medium, else Hard). Within a level: by rating.
 
-- [Easy](#easy) (5)
+- [Easy](#easy) (6)
 - [Medium](#medium) (3)
 
 ## Easy
@@ -14,6 +14,7 @@ Level: Easy / Medium / Hard from LeetCode, your header, or the rating (under 120
 | 1 | [Left Rotation](https://www.hackerrank.com/contests/rait-a-thon/challenges/array-left-rotation/problem) | HackerRank | Easy | Easy | stl | [Left_Rotation.cpp](../HackerRank/Left_Rotation.cpp) | 2026-11-23 |
 | 6 | [Easy Queue](https://www.spoj.com/problems/QUEUEEZ/en/) | SPOJ | Easy | Easy | queue | [QUEUEEZ_Easy_Queue.cpp](../SPOJ/QUEUEEZ_Easy_Queue.cpp) | 2026-11-25 |
 | 7 | [Easy Stack](https://www.spoj.com/problems/STACKEZ/en/) | SPOJ | Easy | Easy | stack | [STACKEZ_Easy_Stack.cpp](../SPOJ/STACKEZ_Easy_Stack.cpp) | 2026-11-25 |
+| 9 | [Tanya and Stairways](https://codeforces.com/problemset/problem/1005/A) | Codeforces | 800 | Easy | stl, implementation | [1005A_Tanya_and_Stairways.cpp](../Codeforces/1005A_Tanya_and_Stairways.cpp) | 2026-12-02 21:25 |
 | 3 | [Jzzhu and Children](https://codeforces.com/problemset/problem/450/A) | Codeforces | 1000 | Easy | stl, implementation | [450A_Jzzhu_and_Children.cpp](../Codeforces/450A_Jzzhu_and_Children.cpp) | 2026-11-25 |
 | 2 | [Array](https://codeforces.com/problemset/problem/300/A) | Codeforces | 1100 | Easy | brute force, constructive algorithms, implementation | [300A_Array.cpp](../Codeforces/300A_Array.cpp) | 2026-11-25 |
 
