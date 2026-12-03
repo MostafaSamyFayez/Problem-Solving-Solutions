@@ -7,7 +7,7 @@
  * Level: Easy
  * Topics: stl, greedy, math, data structures
  * Date Solved: 2026-12-03 13:51
- * Notes: very hard one
+ * Notes: very hard one, easy idea to cut from the biggest but hard to implement
  */
 
 #include <iostream>
