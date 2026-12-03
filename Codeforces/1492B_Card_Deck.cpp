@@ -5,7 +5,7 @@
  * Problem ID: 1492B
  * Difficulty: 1100
  * Level: Easy
- * Topics: stl, greedy, math, data structures
+ * Topics: stl, greedy, math
  * Date Solved: 2026-12-03 13:51
  * Notes: very hard one
  */

@@ -13,7 +13,7 @@
 | 9 | [Tanya and Stairways](https://codeforces.com/problemset/problem/1005/A) | Codeforces | 800 | Easy | stl, implementation | [1005A_Tanya_and_Stairways.cpp](../Codeforces/1005A_Tanya_and_Stairways.cpp) | 2026-12-02 21:25 |
 | 3 | [Jzzhu and Children](https://codeforces.com/problemset/problem/450/A) | Codeforces | 1000 | Easy | stl, implementation | [450A_Jzzhu_and_Children.cpp](../Codeforces/450A_Jzzhu_and_Children.cpp) | 2026-11-25 |
 | 2 | [Array](https://codeforces.com/problemset/problem/300/A) | Codeforces | 1100 | Easy | brute force, constructive algorithms, implementation | [300A_Array.cpp](../Codeforces/300A_Array.cpp) | 2026-11-25 |
-| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math, data structures | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
+| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
 
 ## HackerRank
 

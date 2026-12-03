@@ -4,7 +4,6 @@
 
 - [brute force](#brute-force) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
-- [data structures](#data-structures) (1)
 - [greedy](#greedy) (1)
 - [implementation](#implementation) (3)
 - [math](#math) (1)
@@ -24,17 +23,11 @@
 |---|---|---|---|---|---|---|---|
 | 2 | [Array](https://codeforces.com/problemset/problem/300/A) | Codeforces | 1100 | Easy | brute force, constructive algorithms, implementation | [300A_Array.cpp](../Codeforces/300A_Array.cpp) | 2026-11-25 |
 
-## data structures
-
-| # | Problem | Platform | Difficulty | Level | Topics | Solution | Solved |
-|---|---|---|---|---|---|---|---|
-| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math, data structures | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
-
 ## greedy
 
 | # | Problem | Platform | Difficulty | Level | Topics | Solution | Solved |
 |---|---|---|---|---|---|---|---|
-| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math, data structures | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
+| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
 
 ## implementation
 
@@ -48,7 +41,7 @@
 
 | # | Problem | Platform | Difficulty | Level | Topics | Solution | Solved |
 |---|---|---|---|---|---|---|---|
-| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math, data structures | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
+| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
 
 ## queue
 
@@ -72,5 +65,5 @@
 | 1 | [Left Rotation](https://www.hackerrank.com/contests/rait-a-thon/challenges/array-left-rotation/problem) | HackerRank | Easy | Easy | stl | [Left_Rotation.cpp](../HackerRank/Left_Rotation.cpp) | 2026-11-23 |
 | 9 | [Tanya and Stairways](https://codeforces.com/problemset/problem/1005/A) | Codeforces | 800 | Easy | stl, implementation | [1005A_Tanya_and_Stairways.cpp](../Codeforces/1005A_Tanya_and_Stairways.cpp) | 2026-12-02 21:25 |
 | 3 | [Jzzhu and Children](https://codeforces.com/problemset/problem/450/A) | Codeforces | 1000 | Easy | stl, implementation | [450A_Jzzhu_and_Children.cpp](../Codeforces/450A_Jzzhu_and_Children.cpp) | 2026-11-25 |
-| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math, data structures | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
+| 10 | [Card Deck](https://codeforces.com/problemset/problem/1492/B) | Codeforces | 1100 | Easy | stl, greedy, math | [1492B_Card_Deck.cpp](../Codeforces/1492B_Card_Deck.cpp) | 2026-12-03 13:51 |
 | 8 | [Simple Text Editor](https://www.hackerrank.com/contests/master/challenges/simple-text-editor/problem) | HackerRank | Medium | Medium | stl, stack | [Simple_Text_Editor.cpp](../HackerRank/Simple_Text_Editor.cpp) | 2026-12-02 16:13 |
